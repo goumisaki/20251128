@@ -1,0 +1,42 @@
+@charset "utf-8";
+
+/* .btn- */
+.btn- {
+  position: relative;
+  padding: 1rem 1.5rem;
+  border: 0;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  color: #fff;
+  background-color: #999;
+}
+/* ホバーして白黒に */
+.img-grayscale {
+  transition: .4s;
+}
+.img-grayscale:hover {
+  filter: grayscale(1);
+}
+
+/* ダークモードで彩度を落とす */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #000;
+    color: #999;
+  }
+  .img-darkmode {
+    filter: saturate(80%) brightness(60%);
+  }
+}
+
+/* 基本スタイル */
+body {
+  padding: 1rem;
+}
+img {
+  display: block;
+}
+h2 {
+  margin-top: 3rem;
+}

@@ -1,0 +1,13 @@
+@charset "utf-8";
+
+/* .btn- */
+.btn- {
+  position: relative;
+  padding: 1rem 1.5rem;
+  border: 0;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  color: #fff;
+  background-color: #999;
+}
